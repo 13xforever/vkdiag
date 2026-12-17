@@ -19,9 +19,10 @@ internal static partial class Program
         "MS Idd Device",
         "IndirectKmd",
         "spacedesk Graphics Adapter",
+        "Miracast display port driver V3",
 
         "LuminonCore IDDCX Adapter",
-        "Parsec Virtual Display Adapter"
+        "Parsec Virtual Display Adapter",
     ];
     // ReSharper restore StringLiteralTypo
 
